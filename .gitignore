@@ -26,8 +26,9 @@ Thumbs.db
 *.swp
 *.swo
 
-# Uploads (user generated content)
+# Uploads (user generated content, keep directory structure)
 uploads/*
+!uploads/.htaccess
 !uploads/.gitkeep
 
 # Temporary files
