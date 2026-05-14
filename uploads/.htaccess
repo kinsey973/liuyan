@@ -1,0 +1,5 @@
+# 禁止在 uploads 目录执行 PHP 脚本
+php_flag engine off
+<FilesMatch "\.php$">
+    Deny from all
+</FilesMatch>
